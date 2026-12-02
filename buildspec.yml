@@ -1,0 +1,16 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Starting CI/CD build process"
+
+  build:
+    commands:
+      - echo "Building application"
+      - test -f index.html
+      - echo "Application build successful"
+
+artifacts:
+  files:
+    - index.html
